@@ -1,0 +1,535 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25); /* Adjust the alpha value for darkness */
+  z-index: 999;
+}
+.captchaStyle {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  padding: 20px;
+  /* background: rgba(0, 0, 0, 0.25); */
+  /* border-radius: 8px; */
+}
+.contentOfSections {
+  display: flex;
+  position: fixed;
+  gap: 45px;
+  height: 100%;
+  width: 100%;
+  /* overflow: hidden; */
+}
+/* ################################ */
+/* Left side styling */
+.backGroundDiv {
+  /* height: fit-content; */
+  background-image: url("../../imgs/LatestTRIALNEWWW.gif");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  /* min-height: 90%; */
+  width: 50%;
+}
+
+.leftSideContainer {
+  background-color: transparent;
+  /* top | right | bottom | left */
+  margin: 8% 0 5% 0;
+  height: 83%;
+  display: flex;
+  align-self: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  /* gap: 55px; */
+}
+.logoComingSoon {
+  background-color: transparent;
+  /* top | right | bottom | left */
+  margin: 0 0 0 10%;
+  width: 215px;
+  height: 145px;
+  flex-shrink: 0;
+}
+
+.upgradingContainer {
+  border-radius: 4px;
+  background-color: #ed1c24;
+  /* margin-top: 25%; */
+  display: flex;
+  align-items: center;
+  /* height: 90px; */
+}
+
+.leftSideContainer .secondTitle {
+  color: #fff;
+  background-color: #ed1c24;
+  /* top | right | bottom | left */
+  padding: 0 0 0 10%;
+  /* height: 90px; */
+  font-size: 54px;
+  font-weight: 750;
+}
+@keyframes bouncing-loader {
+  to {
+    /* opacity: 0.8; */
+    transform: translateY(-16px);
+  }
+}
+.bouncing-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 63px;
+  background-color: #ed1c24;
+  padding-left: 4%;
+  padding-right: 30px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.bouncing-loader > div {
+  width: 18px;
+  height: 18px;
+  margin: 3px 6px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  opacity: 1;
+  animation: bouncing-loader 0.6s infinite alternate;
+}
+
+.bouncing-loader > div:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.bouncing-loader > div:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.AppStoreContainer {
+  background-color: transparent;
+  /* top | right | bottom | left */
+  margin: 0 0 0 10%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.appleIconStyle {
+  width: 190px;
+  height: 65px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.googleIconStyle {
+  width: 215px;
+  height: 65px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.mobileVersionContactSection {
+  display: none;
+}
+.btnMobileVersion {
+  display: none;
+}
+/* ################################ */
+/* Right side styling */
+.rightSideContainer {
+  /* top | right | bottom | left */
+  margin: 3% 5% 5% 0;
+  width: 50%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: flex-start; */
+  background-color: #fff;
+  border-left: #4a4f54 solid 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.rightSideContainer .formTitle {
+  padding-top: 5%;
+  width: 80%;
+  padding-left: 10%;
+  background: inherit;
+  width: 520px;
+  color: #5d5d5d;
+  font-size: 48px;
+  font-weight: 750;
+}
+.rightSideContainer .formText {
+  padding-left: 10%;
+  padding-top: 2%;
+  background: inherit;
+  /* width: 465px; */
+  width: 90%;
+  color: #4a4f54;
+  font-size: 24px;
+  font-weight: 300;
+}
+.formContent {
+  padding-top: 5%;
+  padding-left: 10%;
+  background: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+.singleInputField {
+  flex: 2;
+}
+.input-container {
+  margin-right: 20px;
+  /* margin-top: 5px; */
+  width: 90%;
+  border-bottom: 2px solid #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+}
+.inputContainerError {
+  margin-right: 20px;
+  width: 90%;
+  border-bottom: 2px solid #e9262b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+label {
+  display: block;
+  color: #e9262b;
+  font-size: 12px;
+  background: #f5f5f5;
+  font-weight: 700;
+  /* margin-bottom: 8px; */
+  padding-top: 8px;
+  padding-left: 5%;
+}
+
+.custom-input {
+  border: none;
+  outline: none;
+  resize: none; /* Disable textarea resizing */
+  padding: 8px;
+  font-size: 16px;
+  background: #f5f5f5;
+  font-weight: 300;
+  padding-left: 5%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.errorIcon {
+  width: 20px;
+  height: 18px;
+  flex-shrink: 0;
+  background: #f5f5f5;
+  margin-right: 5%;
+}
+.errorStyle {
+  margin-top: 1%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  color: #d7282f;
+  background: inherit;
+  font-weight: 500;
+}
+
+.btnAndSocialContainer {
+  background: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+}
+.btnSubmit {
+  cursor: pointer;
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 215px;
+  height: 50px;
+  border: 0;
+  padding: 15px;
+  margin: 10px 0px;
+}
+.socialLinks {
+  background: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.socialIcon:first-child {
+  background: inherit;
+  margin: 0 5px 0 5px;
+  cursor: pointer;
+  width: 17px;
+  height: 30px;
+  flex-shrink: 0;
+  fill: #000;
+}
+.socialIcon:last-child {
+  background: inherit;
+  margin: 0 5px 0 5px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  fill: #000;
+}
+@media screen and (max-width: 1500px) {
+  .rightSideContainer .formTitle {
+    font-size: 38px;
+    font-weight: 750;
+  }
+  .rightSideContainer .formText {
+    font-size: 20px;
+    font-weight: 300;
+  }
+}
+@media screen and (max-width: 1210px) {
+  .backGroundDiv {
+    width: 100%;
+    background-position: center;
+  }
+  .leftSideContainer {
+    width: 80%;
+    gap: 110px;
+  }
+  .logoComingSoon {
+    /* top | right | bottom | left */
+    margin: 0 0 0 10%;
+  }
+  .upgradingContainer {
+    margin-top: 30%;
+  }
+  .leftSideContainer .secondTitle {
+    /* top | right | bottom | left */
+    padding: 0 0 0 10%;
+    font-size: 40px;
+  }
+  .AppStoreContainer {
+    /* top | right | bottom | left */
+    margin: 0 0 0 10%;
+    justify-content: flex-start;
+  }
+  .btnMobileVersion {
+    display: block;
+    cursor: pointer;
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    width: 215px;
+    height: 50px;
+    border: 0;
+    padding: 15px;
+    /* top | right | bottom | left */
+    margin: 0 0 0 10%;
+  }
+  .rightSideContainer {
+    width: 100%;
+    /* height: 100%; */
+    /* top | right | bottom | left */
+    margin: 5% 5% 5% 5%;
+  }
+  .appleIconStyle {
+    width: 145px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyle {
+    width: 145px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .rightSideContainer .formTitle {
+    width: 100%;
+  }
+  .btnSubmit {
+    width: 120px;
+    height: 50px;
+    padding: 15px;
+    margin: 10px 0px;
+  }
+}
+@media screen and (max-width: 550px) {
+  .contentOfSections {
+    position: static;
+    flex-direction: column;
+  }
+  .backGroundDiv {
+    height: 650px;
+  }
+  .leftSideContainer {
+    width: 95%;
+    height: 500px;
+    gap: 45px;
+    background-image: url("../../imgs/gifMobileVersionTBH.gif");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* right/left top/bottom */
+    /* background-position: 55% 50%; */
+  }
+  .logoComingSoon {
+    width: 134px;
+    /* top | right | bottom | left */
+    margin: 0 0 0 5%;
+    height: 89px;
+    flex-shrink: 0;
+  }
+
+  .backGroundDiv {
+    background-image: none;
+  }
+  .leftSideContainer .secondTitle {
+    /* top | right | bottom | left */
+    padding: 0 0 0 5%;
+    font-size: 30px;
+  }
+  .bouncing-loader > div {
+    width: 12px;
+    height: 12px;
+  }
+  .upgradingContainer {
+    margin-top: 45%;
+  }
+  .leftSideContainer .secondTitle {
+    /* top | right | bottom | left */
+    padding: 0 0 0 5%;
+    font-size: 35px;
+  }
+
+  .AppStoreContainer {
+    /* top | right | bottom | left */
+    margin: 0 0 0 5%;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+    /* flex-direction: column; */
+  }
+  .appleIconStyle {
+    width: 139px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyle {
+    width: 156px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .mobileVersionContactSection {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  .btnMobileVersion {
+    display: block;
+    cursor: pointer;
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    width: 215px;
+    height: 50px;
+    border: 0;
+    padding: 15px;
+    /* top | right | bottom | left */
+    margin: 0 0 0 5%;
+  }
+  .insideBTN {
+    background-color: transparent;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .downGif {
+    background-color: transparent;
+    width: 27px;
+    height: 34px;
+    padding-bottom: 10px;
+  }
+  .btnMobileVersion p {
+    background-color: transparent;
+  }
+  .socialLinksMobileVersionTop {
+    background: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .socialIconMobile {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+  }
+  .rightSideContainer {
+    width: 95%;
+    /* top | right | bottom | left */
+    margin: 4% 10% 4% 2%;
+  }
+
+  .rightSideContainer .formTitle {
+    width: 100%;
+  }
+  .btnSubmit {
+    width: 120px;
+    height: 50px;
+    padding: 15px;
+    margin: 10px 0px;
+  }
+}
+@media screen and (max-width: 450px) {
+  .leftSideContainer {
+    width: 85%;
+    height: 450px;
+    gap: 45px;
+    background-image: url("../../imgs/gifMobileVersionTBH.gif");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .upgradingContainer {
+    margin-top: 55%;
+  }
+  .mobileVersionContactSection {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 350px) {
+  .leftSideContainer {
+    width: 85%;
+    height: 430px;
+    gap: 50px;
+  }
+}

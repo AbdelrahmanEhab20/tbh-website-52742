@@ -1,0 +1,287 @@
+.companiesSection {
+  background-color: #f7f7f7;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 8%;
+  /* margin-bottom: 5%; */
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+}
+.leftSectionCompanies {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #eaeaea;
+  border-radius: 4px;
+  padding-top: 2%;
+  padding-bottom: 2%;
+  height: 400px;
+  flex: 1;
+}
+
+.titleStyleCompanies {
+  background-color: #eaeaea;
+  color: #5d5d5d;
+  font-size: 58px;
+  font-weight: 700;
+  padding-top: 2%;
+  margin-left: 8%;
+}
+.communityDiv {
+  background-color: #ed1c24;
+  width: fit-content;
+  /* background-color: transparent; */
+  color: #ffffff;
+  padding-left: 8%;
+  padding-right: 2%;
+  font-size: 58px;
+  font-weight: 700;
+}
+
+.divTextCompanies {
+  background-color: #eaeaea;
+  margin-left: 8%;
+}
+.textStyleCompanies {
+  background-color: #eaeaea;
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 300;
+}
+.btnCompanies {
+  cursor: pointer;
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 215px;
+  height: 50px;
+  border: 0;
+  padding: 15px;
+  margin: 10px 0px;
+  margin-left: 8%;
+}
+.rightSectionCompanies {
+  flex: 1.5;
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  /* grid-template-rows: 3fr; */
+  row-gap: 20px;
+  column-gap: 20px;
+  height: 400px;
+  /* justify-content: space-between; */
+}
+.divCarArrow {
+  width: 115px;
+  height: 115px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* cursor: pointer; */
+  transition: transform 0.3s ease-in-out;
+}
+
+.divCarArrow:first-child:hover {
+  transform: scale(1.1);
+  /* background-color: #5d5d5d; */
+  /* cursor: pointer; */
+  cursor: url("../../imgs/roeckt4px.webp") 40 40, pointer;
+}
+.divCarArrow:last-child:hover {
+  transform: scale(1.1);
+  /* background-color: #5d5d5d; */
+  cursor: url("../../imgs/roeckt4px.webp") 40 40, pointer;
+}
+.leftCompanyCarStyle,
+.rightCompanyCarStyle {
+  background-color: transparent;
+  width: 20px;
+  height: 30px;
+  flex-shrink: 0;
+}
+.singleIconStyle {
+  width: 115px;
+  height: 115px;
+  flex-shrink: 0;
+  background-color: transparent;
+}
+@media screen and (max-width: 1500px) {
+  .titleStyleCompanies {
+    font-size: 50px;
+  }
+  .communityDiv {
+    font-size: 50px;
+  }
+  .textStyleCompanies {
+    font-size: 22px;
+  }
+}
+@media screen and (max-width: 1235px) {
+  .companiesSection {
+    background-color: #f7f7f7;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 5%;
+    /* margin-bottom: 5%; */
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+  .communityDiv {
+    width: 100%;
+  }
+  .leftSectionCompanies {
+    height: 100%;
+    width: 100%;
+  }
+  .rightSectionCompanies {
+    flex: 1;
+    width: 100%;
+    grid-template-columns: repeat(5, auto);
+    justify-content: space-between;
+  }
+  /* .divCarArrow { */
+  /* width: 80px;
+    height: 80px; */
+  /* } */
+  .singleIconStyle {
+    /* width: 80px;
+    height: 80px; */
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 825px) {
+  .titleStyleCompanies {
+    font-size: 40px;
+  }
+  .communityDiv {
+    font-size: 40px;
+  }
+  .textStyleCompanies {
+    font-size: 20px;
+  }
+  .rightSectionCompanies {
+    width: 100%;
+    grid-template-columns: repeat(4, auto);
+    row-gap: 15px;
+    column-gap: 15px;
+    align-content: start;
+  }
+  .divCarArrow:first-child:hover {
+    transform: scale(1);
+  }
+  .divCarArrow:last-child:hover {
+    transform: scale(1);
+  }
+  .btnCompanies {
+    width: 156px;
+    height: 49px;
+    flex-shrink: 0;
+  }
+}
+@media screen and (max-width: 665px) {
+  .divCarArrow {
+    width: 90px;
+    height: 90px;
+  }
+  .leftCompanyCarStyle,
+  .rightCompanyCarStyle {
+    background-color: transparent;
+    width: 15px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+  .singleIconStyle {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 545px) {
+  .divCarArrow {
+    width: 80px;
+    height: 80px;
+  }
+
+  .singleIconStyle {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 490px) {
+  .rightSectionCompanies {
+    width: 100%;
+    /* grid-template-columns: repeat(3, auto); */
+    /* grid-template-columns: repeat(4, auto); */
+  }
+  .divCarArrow {
+    width: 70px;
+    height: 70px;
+  }
+
+  .singleIconStyle {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 440px) {
+  .rightSectionCompanies {
+    width: 100%;
+    /* grid-template-columns: repeat(3, auto); */
+    /* grid-template-columns: repeat(3, auto); */
+    grid-template-columns: repeat(3, auto);
+  }
+  .divCarArrow {
+    width: 90px;
+    height: 90px;
+  }
+
+  .singleIconStyle {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 400px) {
+  .divCarArrow {
+    width: 80px;
+    height: 80px;
+  }
+
+  .singleIconStyle {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}
+@media screen and (max-width: 360px) {
+  .divCarArrow {
+    width: 65px;
+    height: 65px;
+  }
+
+  .singleIconStyle {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    background-color: transparent;
+  }
+}

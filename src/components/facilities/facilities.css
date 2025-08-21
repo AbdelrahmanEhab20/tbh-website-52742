@@ -1,0 +1,98 @@
+.mainContainerFacilities {
+  background-color: #f7f7f7;
+  width: 100%;
+  padding-bottom: 20px;
+}
+.facilitiesContainer {
+  background-color: #f7f7f7;
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  justify-content: space-between;
+  gap: 10px;
+}
+.hrStyle {
+  border: 0.5px solid #eaeaea;
+  background-color: #eaeaea;
+  height: 2px;
+}
+.elementsFacilities {
+  background-color: #f7f7f7;
+  /* display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px; */
+  margin-top: 2%;
+  margin-bottom: 2%;
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  grid-template-rows: 1fr;
+  justify-content: space-between;
+}
+
+.singleELement {
+  background-color: #f7f7f7;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.iconStyleItem {
+  background-color: #f7f7f7;
+
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+.itemDetailsTitle {
+  background-color: #f7f7f7;
+  color: #ed1c24;
+  font-size: 16px;
+  font-weight: 700;
+}
+.itemDetailsText {
+  background-color: #f7f7f7;
+  color: #5d5d5d;
+  font-size: 16px;
+  font-weight: 300;
+  overflow-wrap: break-word;
+}
+@media screen and (max-width: 1195px) {
+  .elementsFacilities {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    align-items: flex-start;
+    row-gap: 35px;
+    column-gap: 50px;
+  }
+}
+@media screen and (max-width: 660px) {
+  .elementsFacilities {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: space-between;
+    align-items: flex-start;
+    row-gap: 35px;
+    column-gap: 10px;
+  }
+}
+@media screen and (max-width: 400px) {
+  .itemDetailsTitle {
+    background-color: #f7f7f7;
+    color: #ed1c24;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .itemDetailsText {
+    background-color: #f7f7f7;
+    color: #5d5d5d;
+    font-size: 13px;
+    font-weight: 300;
+    overflow-wrap: break-word;
+  }
+}

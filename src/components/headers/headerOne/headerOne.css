@@ -1,0 +1,42 @@
+.contentFirstHeader {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 10% 10% 0 10%;
+}
+.dataSection .firstTitle {
+  color: #5d5d5d;
+  font-size: 80px;
+  font-weight: 750;
+}
+
+.dataSection .secondTitle {
+  color: #fff;
+  font-size: 80px;
+  font-weight: 750;
+  width: 100%;
+  background-color: #ed1c24;
+}
+.dataSection .textHeader {
+  color: #5d5d5d;
+  font-size: 32px;
+  font-weight: 300;
+}
+.imageFirstHeader {
+  width: 710px;
+  height: 675px;
+}
+.btnFirstHeader {
+  cursor: pointer;
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 215px;
+  height: 50px;
+  border: 0;
+  padding: 15px;
+  margin: 10px 0px;
+}

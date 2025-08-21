@@ -1,0 +1,172 @@
+.headerOneTrial {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.trialImageStyle {
+  width: 100%;
+
+  /* height: 100%; */
+}
+
+.divButton {
+  position: absolute;
+  top: 66%;
+  left: 10%;
+  z-index: 1000;
+}
+
+.btnHeaders {
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 215px;
+  height: 50px;
+  border: 0;
+  padding: 15px;
+  margin: 10px 0px;
+}
+
+.divButtonThird {
+  position: absolute;
+  top: 75%;
+  left: 10%;
+  z-index: 1000;
+}
+
+.divButtonFourth {
+  position: absolute;
+  top: 70%;
+  left: 10%;
+  z-index: 1000;
+}
+.divCarousel {
+  background-color: transparent;
+  position: absolute;
+  top: 95%;
+  left: 10%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.carouselIcon {
+  background-color: transparent;
+  width: 14px;
+  height: 20px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.dotsContainer {
+  display: flex;
+  background-color: transparent;
+
+  gap: 5px;
+}
+.singleDot {
+  background-color: transparent;
+
+  width: 10px;
+  height: 5px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  opacity: 0.2;
+  background: #5d5d5d;
+}
+
+.singleSelectedDot {
+  background-color: transparent;
+  width: 20px;
+  height: 5px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  background: #5d5d5d;
+}
+@media screen and (max-width: 1000px) {
+  .btnHeaders {
+    width: 150px;
+    height: fit-content;
+  }
+  .carouselIcon {
+    width: 10px;
+    height: 16px;
+  }
+  .appleIconStyleHeaders {
+    width: 139px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 156px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+@media screen and (max-width: 700px) {
+  .btnHeaders {
+    width: 150px;
+    height: fit-content;
+  }
+  .carouselIcon {
+    width: 10px;
+    height: 16px;
+  }
+  .appleIconStyleHeaders {
+    width: 135px;
+    height: 45px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 154px;
+    height: 45px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .divButtonThird {
+    top: 70%;
+  }
+  .divCarousel {
+    top: 93%;
+  }
+}
+@media screen and (max-width: 575px) {
+  .headerOneTrial,
+  .imageHeader {
+    background-color: #eaeaea;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .divAppStores {
+    position: static;
+    margin-left: 6%;
+  }
+  .divCarousel {
+    background-color: #eaeaea;
+    position: static;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+  }
+  .divButton {
+    position: static;
+    margin-left: 6%;
+  }
+  .divButtonThird {
+    position: static;
+    margin-left: 5%;
+  }
+  .divButtonFourth {
+    position: static;
+    margin-left: 5%;
+  }
+}

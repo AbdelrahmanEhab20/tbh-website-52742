@@ -1,0 +1,121 @@
+.footerSectionStyle {
+  background-color: #5d5d5d;
+  width: 100%;
+}
+.footerContent {
+  background-color: transparent;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 80%;
+  margin: 0 auto;
+}
+.leftFooterSection {
+  background-color: transparent;
+  padding: 5% 0 5% 0;
+}
+.styleLogoFooter {
+  background-color: transparent;
+  width: 215px;
+  height: 145px;
+  flex-shrink: 0;
+}
+.rightFooterSection {
+  background-color: #ed1c24;
+  padding: 2%;
+  margin-bottom: 2%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 50px;
+}
+.contentContainer {
+  background-color: #ed1c24;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.titleFooterStyle {
+  background-color: #ed1c24;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.textFooterStyle {
+  background-color: #ed1c24;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 300;
+}
+.ADDRESS {
+  border: none;
+  transition: transform 0.3s ease-in-out;
+}
+.ADDRESS:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  /* font-weight: 400; */
+}
+.socialMediaCommunity {
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.communityContainer {
+  background-color: #ed1c24;
+}
+.communityStyle {
+  background-color: #ed1c24;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.socialMediaIcons {
+  background-color: #ed1c24;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.socialIconFooter {
+  background-color: #ed1c24;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+@media screen and (max-width: 570px) {
+  .leftFooterSection {
+    margin-left: 10%;
+    margin-top: 4%;
+    margin-bottom: 4%;
+  }
+  .footerContent {
+    flex-direction: column;
+    width: 100%;
+  }
+  .rightFooterSection {
+    background-color: #ed1c24;
+    padding: 2%;
+    width: 100%;
+    margin-bottom: 0%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 50px;
+  }
+  .contentContainer {
+    margin-left: 9%;
+    margin-top: 4%;
+  }
+  .socialMediaCommunity {
+    margin-left: 9%;
+    margin-bottom: 4%;
+  }
+}

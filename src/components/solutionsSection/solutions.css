@@ -1,0 +1,131 @@
+.backDivSolutions {
+  background-color: #f7f7f7;
+  width: 100%;
+}
+.solutionsMainSection {
+  background-color: #f7f7f7;
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 5%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+.leftSolutionsSection {
+  background-color: #f7f7f7;
+  flex: 1;
+}
+.rightSolutionsSection {
+  background-color: #f7f7f7;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.titleSolutions {
+  background-color: #f7f7f7;
+  color: #5d5d5d;
+  font-size: 58px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.textSolutions {
+  background-color: #f7f7f7;
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 135%;
+}
+.typesSolutions {
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.singleType {
+  background-color: #f7f7f7;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.backDivIcon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.detailsIcon {
+  background-color: transparent;
+  width: 32px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.detailsOfType {
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.titleDetails {
+  background-color: #f7f7f7;
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 135%;
+}
+.textDetails {
+  background-color: #f7f7f7;
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 135%;
+}
+.btnSolutions {
+  cursor: pointer;
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  width: 215px;
+  height: 50px;
+  border: 0;
+  padding: 15px;
+  margin: 10px 0px;
+}
+@media screen and (max-width: 1500px) {
+  .titleSolutions {
+    background-color: #f7f7f7;
+    color: #5d5d5d;
+    font-size: 44px;
+    font-weight: 750;
+    text-transform: uppercase;
+  }
+  .textSolutions {
+    background-color: #f7f7f7;
+    color: #5d5d5d;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 135%;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .solutionsMainSection {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 800px) {
+  .btnSolutions {
+    width: 156px;
+    height: 49px;
+    flex-shrink: 0;
+  }
+}

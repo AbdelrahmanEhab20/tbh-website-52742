@@ -1,0 +1,128 @@
+.getOurAppSectionStyle {
+  background-color: #f7f7f7;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+}
+.leftSideSectionGetSec {
+  /* height: 100%; */
+  background: #eaeaea;
+  border-radius: 4px;
+  padding: 2%;
+}
+.titleSectionStyle {
+  background-color: transparent;
+  color: #5d5d5d;
+  font-size: 30px;
+  font-weight: 900;
+}
+.textSectionStyle {
+  margin-top: 2%;
+  background-color: transparent;
+  width: 365px;
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 300;
+}
+.rightSideSectionGetSec {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  /* grid-template-rows: 2fr; */
+  row-gap: 20px;
+  column-gap: 10px;
+  justify-content: space-between;
+}
+.singleItemStyleApp {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  /* justify-content: flex-start; */
+}
+.styleIconApp {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+}
+.singleElementTitle {
+  color: #5d5d5d;
+  font-size: 32px;
+  font-weight: 500;
+}
+.singleElementText {
+  /* width: 335px; */
+  color: #5d5d5d;
+  font-size: 24px;
+  font-weight: 300;
+}
+@media screen and (max-width: 1500px) {
+  .titleSectionStyle {
+    font-size: 35px;
+  }
+  .textSectionStyle {
+    /* width: 80%; */
+    font-size: 26px;
+  }
+}
+@media screen and (max-width: 1180px) {
+  .getOurAppSectionStyle {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .leftSideSectionGetSec {
+    width: 100%;
+  }
+  .titleSectionStyle {
+    background-color: transparent;
+    color: #5d5d5d;
+    font-size: 35px;
+    font-weight: 900;
+  }
+  .textSectionStyle {
+    margin-top: 2%;
+    background-color: transparent;
+    width: 80%;
+    color: #5d5d5d;
+    font-size: 26px;
+    font-weight: 300;
+  }
+}
+@media screen and (max-width: 680px) {
+  .titleSectionStyle {
+    background-color: transparent;
+    color: #5d5d5d;
+    font-size: 24px;
+    font-weight: 900;
+  }
+  .textSectionStyle {
+    margin-top: 2%;
+    background-color: transparent;
+    width: 100%;
+    color: #5d5d5d;
+    font-size: 20px;
+    font-weight: 300;
+  }
+  .rightSideSectionGetSec {
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    /* grid-template-rows: 2fr; */
+    row-gap: 20px;
+    column-gap: 10px;
+    justify-content: space-between;
+  }
+  .singleElementTitle {
+    color: #5d5d5d;
+    font-size: 24px;
+    font-weight: 500;
+  }
+  .singleElementText {
+    /* width: 335px; */
+    color: #5d5d5d;
+    font-size: 20px;
+    font-weight: 300;
+  }
+}

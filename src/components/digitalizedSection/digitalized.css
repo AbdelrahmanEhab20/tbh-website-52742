@@ -1,0 +1,149 @@
+.sectionDigitStyle {
+  padding-top: 40px;
+  /* padding-bottom: 20px; */
+  position: relative;
+  width: 80%;
+
+  margin: 0 auto;
+  margin-top: 1%;
+  padding-bottom: 1%;
+  height: 100%;
+  background-color: #f7f7ff;
+  margin-bottom: 20px;
+}
+.imageHeaderDigit {
+  background-color: #f7f7ff;
+}
+.imageStyleDigit {
+  width: 100%;
+  background-color: #f7f7ff;
+}
+.divAppStores {
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  position: absolute;
+  top: 75%;
+  left: 3%;
+  z-index: 1000;
+}
+.appleIconStyleHeaders {
+  background-color: transparent;
+  cursor: pointer;
+  width: 138px;
+  height: 46px;
+  flex-shrink: 0;
+}
+.googleIconStyleHeaders {
+  background-color: transparent;
+  cursor: pointer;
+  width: 157px;
+  height: 46px;
+  flex-shrink: 0;
+}
+@media screen and (max-width: 1100px) {
+  .appleIconStyleHeaders {
+    width: 120px;
+    height: 45px;
+    flex-shrink: 0;
+    /* cursor: pointer */
+  }
+  .googleIconStyleHeaders {
+    width: 120px;
+    height: 45px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+@media screen and (max-width: 875px) {
+  .appleIconStyleHeaders {
+    width: 110px;
+    height: 40px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 110px;
+    height: 40px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+/* ##################### */
+/* 800 px should change the image  to be in mobile version and*/
+/* re position the buttons */
+@media screen and (max-width: 800px) {
+  .divAppStores {
+    gap: 10px;
+    position: absolute;
+    top: 60%;
+    left: 5%;
+    z-index: 1000;
+  }
+  .appleIconStyleHeaders {
+    width: 140px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 155px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+@media screen and (max-width: 575px) {
+  .divAppStores {
+    gap: 10px;
+    position: absolute;
+    top: 60%;
+    left: -1%;
+    z-index: 1000;
+  }
+  .appleIconStyleHeaders {
+    width: 140px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 155px;
+    height: 46px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+@media screen and (max-width: 420px) {
+  .appleIconStyleHeaders {
+    width: 120px;
+    height: 40px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 120px;
+    height: 40px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
+@media screen and (max-width: 350px) {
+  .divAppStores {
+    gap: 5px;
+  }
+  .appleIconStyleHeaders {
+    width: 110px;
+    height: 35px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .googleIconStyleHeaders {
+    width: 110px;
+    height: 35px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+}
